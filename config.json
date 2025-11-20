@@ -1,0 +1,22 @@
+{
+  "parser": {
+    "slide_detection": {
+      "h1_as_title": true,
+      "h2_as_content": true,
+      "h3_as_bullet": true,
+      "hr_as_break": true
+    },
+    "content_extraction": {
+      "extract_images": true,
+      "extract_code_blocks": true,
+      "extract_tables": true,
+      "extract_lists": true,
+      "extract_links": true
+    }
+  },
+  "output": {
+    "indent": 2,
+    "ensure_ascii": false
+  }
+}
+

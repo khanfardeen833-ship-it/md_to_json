@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Output files
+*.json
+!config.json
+!package*.json
+!test_output.json  # Keep test output for verification
+
+# Test files (keep test_crewai_agents.py)
+# test_*.py
+*_test.py
+verify_*.py
+quick_*.py
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
